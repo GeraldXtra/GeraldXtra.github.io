@@ -1,3 +1,4 @@
+import ukSite from "../assets/work/uk-site.webp";
 import freshfind from "../assets/work/freshfind.webp";
 import safenote from "../assets/work/safenote.webp";
 import tessa from "../assets/work/tessa.webp";
@@ -8,6 +9,21 @@ import crunchyroll from "../assets/work/crunchyroll.webp";
 /* The showcase, in order. type drives the filters, label is the address shown in the frame. */
 export const PROJECTS = [
   {
+    key: "diaspora-hub",
+    name: "Diaspora Hub",
+    type: "web",
+    typeLabel: "Web development, client project",
+    label: "uk-site-sandy.vercel.app",
+    image: ukSite,
+    width: 1100,
+    height: 792,
+    lazy: false,
+    alt: "The Diaspora Hub home page, with a search bar, a photo of Westminster, a list of common tasks and the first weeks guide",
+    desc: "A site I built for a client in the UK, giving practical help to people from every country who live there or are moving there. It covers settling in, work, housing, health, money and student life, with a first weeks checklist, help near you by postcode, and tools to compare money transfers, convert currency and plan a budget.",
+    stack: ["Next.js", "React"],
+    links: [{ href: "https://uk-site-sandy.vercel.app", text: "Open Diaspora Hub" }],
+  },
+  {
     key: "freshfind",
     name: "FreshFind",
     type: "web",
@@ -16,7 +32,7 @@ export const PROJECTS = [
     image: freshfind,
     width: 1100,
     height: 550,
-    lazy: false,
+    lazy: true,
     alt: "The FreshFind home page, with a Lagos market photo and a search bar for markets",
     desc: "A guide to farmers markets in Lagos, built by my team of four for TechWiz 7, Aptech's world tech championship. It shows where each market is, when it opens and what's in season. I led the team and built the home page, the market data, the shared layout and the chat assistant.",
     stack: ["React", "Vite", "React Router", "JSON data", "Geolocation"],

@@ -1,9 +1,9 @@
 /* The About section: the timeline, the quick facts for screen readers, and the board rows. */
 
 export const TIMELINE = [
-  { year: "2022", text: "Started teaching myself to build for the web." },
+  { year: "2022", text: "Started coding, teaching myself to build for the web." },
   { year: "2024", text: "Started freelancing for founders and small teams." },
-  { year: "Now", text: "Studying at Aptech in Ajao Estate, and building Tessa." },
+  { year: "Now", text: "Studied Software Engineering at Aptech in Ajao Estate. Building Tessa." },
 ];
 
 export const FACTS = [
@@ -20,7 +20,7 @@ export const BOARD_ROWS = [
   {
     label: "Now",
     value: "BUILDING TESSA",
-    cycle: "BUILDING TESSA|APTECH STUDENT|TAKING NEW WORK",
+    cycle: "BUILDING TESSA|STUDIED AT APTECH|TAKING NEW WORK",
     now: true,
   },
   { label: "Focus", value: "FULL STACK AND UI" },

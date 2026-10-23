@@ -8,15 +8,15 @@ export default function About() {
     <section className="section" id="about" aria-labelledby="about-title">
       <div className="wrap">
         <h2 id="about-title" className="about__title reveal-wipe">
-          Taught myself in 2022. Freelancing since 2024.
+          Started coding in 2022. Freelancing since 2024.
         </h2>
         <div className="about__grid">
           <div className="about__body">
             <p className="first reveal">
-              I spent two years teaching myself to build for the web, starting in 2022, and I'm currently furthering
-              my tech education at Aptech in Ajao Estate, Lagos. The <span data-years="">{yearsWord()}</span> years
-              since have gone into freelancing for founders and small teams who needed one person to take a rough idea
-              through design and all the way into working code.
+              I started coding in 2022, teaching myself to build for the web, and I studied Software Engineering at
+              Aptech in Ajao Estate, Lagos. The last <span data-years="">{yearsWord()}</span> years have gone into
+              freelancing for founders and small teams who needed one person to take a rough idea through design and
+              all the way into working code.
             </p>
             <p className="reveal">
               How I work isn't complicated. I sit with the problem until I actually understand it, sketch until the flow
