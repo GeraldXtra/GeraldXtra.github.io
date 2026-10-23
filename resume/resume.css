@@ -133,11 +133,11 @@ svg.i--fill { fill: currentColor; stroke: none; }
 /* body: two columns */
 .cols {
   display: grid;
-  grid-template-columns: minmax(0, 63fr) minmax(0, 37fr);
+  grid-template-columns: minmax(0, 65fr) minmax(0, 35fr);
   gap: 0 8mm;
   align-items: start;
 }
-.col { display: grid; gap: 4.6mm; align-content: start; min-width: 0; }
+.col { display: grid; gap: 4.2mm; align-content: start; min-width: 0; }
 .col--side { padding-left: 8mm; border-left: 1px solid var(--line); }
 
 /* section labels, like the site's small labels, each with a short accent mark. No letter-spacing:
@@ -167,7 +167,7 @@ svg.i--fill { fill: currentColor; stroke: none; }
 .points li::before { content: ""; width: 1.7mm; height: 1.7mm; margin-top: .5em; background: var(--accent); }
 
 /* selected work */
-.work { display: grid; gap: 2.4mm; }
+.work { display: grid; gap: 1.8mm; }
 .project__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4mm 2.6mm; }
 .project__name { font-size: 9.6pt; font-weight: 700; letter-spacing: -.01em; color: var(--ink); }
 .project__type { font-size: 8pt; color: var(--ink-3); }

@@ -23,11 +23,15 @@ export default defineConfig({
       },
     },
   },
+  // On Windows "localhost" can bind to IPv6 only, and the browser then gets some module requests
+  // refused and shows a blank page. Pinning IPv4 keeps every request on one address.
   server: {
+    host: "127.0.0.1",
     port: 5173,
     open: true,
   },
   preview: {
+    host: "127.0.0.1",
     port: 4173,
   },
 });

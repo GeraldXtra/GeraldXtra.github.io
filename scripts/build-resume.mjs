@@ -236,6 +236,23 @@ async function printOne(cdp, url, theme) {
     sessionId,
   );
   if (!(fontsOk.result && fontsOk.result.value)) throw new Error("Archivo did not load. Check resume/fonts.");
+  /* The sheet is one fixed A4 page with overflow hidden, so too much content is clipped rather than
+     spilling onto a second page. Measure each column against the bottom margin instead. */
+  const over = await cdp.send(
+    "Runtime.evaluate",
+    {
+      expression: `(() => {
+        const sheet = document.querySelector(".sheet");
+        const limit = sheet.getBoundingClientRect().bottom - parseFloat(getComputedStyle(sheet).paddingBottom);
+        const bottom = Math.max(...[...document.querySelectorAll(".col")].map((c) => c.getBoundingClientRect().bottom));
+        return (bottom - limit) * 25.4 / 96;
+      })()`,
+      returnByValue: true,
+    },
+    sessionId,
+  );
+  const overMm = over.result && over.result.value;
+  if (overMm > 0.2) throw new Error(`The ${theme} resume runs ${overMm.toFixed(1)} mm past the bottom margin and would be cut off. Trim the content or the spacing in resume/resume.css.`);
   const { data } = await cdp.send(
     "Page.printToPDF",
     { printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false, transferMode: "ReturnAsBase64" },
